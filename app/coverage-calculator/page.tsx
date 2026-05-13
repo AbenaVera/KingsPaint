@@ -1,11 +1,12 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { Navbar } from '@/components/layout/Navbar'
 import { Footer } from '@/components/layout/Footer'
 import { CartDrawer } from '@/components/layout/CartDrawer'
-import { Calculator, Info, RefreshCcw } from 'lucide-react'
+import { Calculator, Info, RefreshCcw, ArrowRight } from 'lucide-react'
 import { products } from '@/lib/mock/products'
 import { formatCurrency } from '@/lib/utils'
 
