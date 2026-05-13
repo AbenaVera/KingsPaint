@@ -4,9 +4,9 @@ import { useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
-import { ChevronLeft, Lock, CreditCard, Smartphone, CheckCircle2, ArrowRight } from 'lucide-react'
+import { ChevronLeft, Lock, CreditCard, Smartphone, CheckCircle2, ArrowRight, ShieldCheck } from 'lucide-react'
 import { useCartStore } from '@/store/cartStore'
-import { formatCurrency } from '@/lib/utils'
+import { formatCurrency, cn } from '@/lib/utils'
 import { Logo } from '@/components/layout/Logo'
 import { toast } from 'sonner'
 import { useRouter } from 'next/navigation'
@@ -264,9 +264,3 @@ export default function CheckoutPage() {
     </div>
   )
 }
-
-function cn(...classes: any[]) {
-  return classes.filter(Boolean).join(' ')
-}
-
-import { ShieldCheck } from 'lucide-react'
