@@ -1,27 +1,29 @@
 import { Navbar } from '@/components/layout/Navbar'
 import { Footer } from '@/components/layout/Footer'
-import { CartDrawer } from '@/components/layout/CartDrawer'
-import { Hero } from '@/components/home/Hero'
-import { BrandBar } from '@/components/home/BrandBar'
-import { FeaturedCollections } from '@/components/home/FeaturedCollections'
-import { ProductShowcase } from '@/components/home/ProductShowcase'
-import { BrandStory } from '@/components/home/BrandStory'
-import { ColorInspiration } from '@/components/home/ColorInspiration'
-import { Testimonials } from '@/components/home/Testimonials'
+import { Carousel } from '@/components/home/Carousel'
+import { TextDiscover } from '@/components/home/TextDiscover'
+import { Brands } from '@/components/home/Brands'
+import { ColorChart } from '@/components/home/ColorChart'
+import { ProductsSection } from '@/components/home/ProductsSection'
+import { Services } from '@/components/home/Services'
+import { Heritage } from '@/components/home/Heritage'
+import { PaymentMethods } from '@/components/home/PaymentMethods'
+import { ContactUs } from '@/components/home/ContactUs'
 
 export default function HomePage() {
   return (
     <>
       <Navbar />
-      <CartDrawer />
       <main>
-        <Hero />
-        <BrandBar />
-        <FeaturedCollections />
-        <ProductShowcase />
-        <BrandStory />
-        <ColorInspiration />
-        <Testimonials />
+        <Carousel />
+        <TextDiscover />
+        <Brands />
+        <ColorChart />
+        <ProductsSection />
+        <Services />
+        <Heritage />
+        <PaymentMethods />
+        <ContactUs />
       </main>
       <Footer />
     </>
